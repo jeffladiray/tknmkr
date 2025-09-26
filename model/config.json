@@ -1,0 +1,12 @@
+{
+  "vocab_size": 5000,
+  "min_frequency": 3,
+  "max_sentence_length": 1024,
+  "normalization_config": {
+    "normalize_unicode": true,
+    "remove_extra_whitespaces": true,
+    "add_dummy_prefix": true,
+    "escape_whitespaces": true
+  },
+  "unk_coverage": 0.9995
+}
